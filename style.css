@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f7;
+    padding: 20px;
+    text-align: center;
+    color: #26394d;
+    margin: 0;
+}
+
+input, button {
+    margin: 4px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    background: #e1ebf5;
+    cursor: pointer;
+    color: #26394d;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.card {
+    width: 246px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: white;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+    border-color: #d3dfe9;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card.highlight {
+    border-color: #47758f;
+}
+
+.card.favorite {
+    background: #fff3cc;
+}
+
+#banner {
+    background: #f7d8d8;
+    color: #822;
+    padding: 10px;
+}
+
+#modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 90%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.modal-content img {
+    max-width: 300px;
+    width: 100%;
+}
+
+.hidden, #modal.hidden {
+    display: none;
+}
+
+.dark-theme {
+    background: #262626;
+    color: white;
+}
+
+.dark-theme .card {
+    background: #414141;
+}
+
+.dark-theme .card.favorite {
+    background: #6d5a28;
+}
+
+.dark-theme #banner {
+    color: #822;
+}
+
+.add-form {
+    background: white;
+    border: 1px solid #cedbe8;
+    border-radius: 10px;
+    max-width: 950px;
+    margin: 20px auto;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+button:hover {
+    background: #cbdced;
+}
+
+#add-btn, #theme-btn {
+    background: #315d8a;
+    color: white;
+}
+
+#tabs {
+    margin: 16px 0;
+}
+
+.example {
+    font-size: 14px;
+}
+
+.dark-theme .add-form {
+    background: #414141;
+    border-color: #666;
+}
+
+@media (max-width: 600px) {
+    .add-form input, #search {
+        width: 85%;
+        box-sizing: border-box;
+    }
+}

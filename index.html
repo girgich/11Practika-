@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея артефактов</title>
+    <meta name="description" content="Учебная интерактивная галерея артефактов: категории, поиск и избранное.">
+    <meta name="keywords" content="галерея, артефакты, учебный проект">
+    <meta property="og:title" content="Галерея артефактов">
+    <meta property="og:description" content="Учебная интерактивная галерея с поиском и категориями.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Галерея артефактов">
+    <meta name="twitter:description" content="Учебная интерактивная галерея.">
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./script.js"></script>
+</head>
+<body>
+    <h1>Галерея артефактов</h1>
+    <p>Добавляйте изображения, распределяйте их по категориям и отмечайте избранное.</p>
+    <div class="add-form">
+        <input id="artifact-title" aria-label="Название" placeholder="Название">
+        <input id="artifact-category" aria-label="Категория" placeholder="Категория">
+        <input id="artifact-image" aria-label="URL изображения" placeholder="URL изображения">
+        <button id="add-btn">Добавить артефакт</button>
+    </div>
+    <p class="example">Примеры пути к изображению: images/flower1.webp, images/flower2.webp, images/phone.webp</p>
+    <p id="banner" class="hidden" role="alert">Заполните все поля!</p>
+    <input id="search" aria-label="Поиск по категории" placeholder="Поиск по категории">
+    <button id="theme-btn">Сменить тему</button>
+    <div id="tabs">
+        <button id="all-btn">Все</button>
+    </div>
+    <p>Всего артефактов: <span id="count">0</span></p>
+    <div id="gallery"></div>
+    <div id="modal" class="hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Артефакт</h2>
+            <p id="modal-category"></p>
+            <img id="modal-image" src="/images/flower1.webp" alt="Артефакт" loading="lazy">
+            <p>
+                <button id="close-btn">Закрыть</button>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
