@@ -146,4 +146,12 @@ button:hover {
         width: 85%;
         box-sizing: border-box;
     }
+
+    #theme-btn {
+        margin-top: 14px;
+    }
+
+    #tabs {
+        margin-top: 6px;
+    }
 }
